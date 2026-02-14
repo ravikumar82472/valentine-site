@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #f7dce9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 320px;
+  animation: pop 0.5s ease;
+  position: relative;
+}
+
+.hidden {
+  display: none;
+}
+
+.icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* BUTTON SECTION */
+.buttons {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  height: 50px;
+}
+
+/* COMMON BUTTON STYLE */
+button {
+  padding: 12px 26px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease,
+              left 0.2s ease,
+              top 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* YES BUTTON (RIGHT SIDE) */
+.yes-btn {
+  background: #ff6fae;
+  color: #fff;
+  position: absolute;
+  right: 0;
+}
+
+/* NO BUTTON (LEFT SIDE) */
+.no-btn {
+  background: #ccc;
+  color: #333;
+  position: absolute;
+  left: 0;
+}
+
+/* GIF */
+.gif {
+  width: 200px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+/* CONFETTI */
+.confetti-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: pink;
+  animation: fall 3s linear infinite;
+}
+
+/* ANIMATIONS */
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
